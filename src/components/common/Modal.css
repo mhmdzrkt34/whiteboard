@@ -1,0 +1,54 @@
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 20, 30, 0.32);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal-panel {
+  width: 420px;
+  max-width: calc(100vw - 32px);
+  max-height: calc(100vh - 64px);
+  overflow-y: auto;
+  background: var(--bg-panel);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border);
+}
+
+.modal-panel__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.modal-panel__header h3 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.modal-panel__close {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  display: flex;
+  padding: 4px;
+  border-radius: 6px;
+}
+
+.modal-panel__close:hover {
+  background: var(--bg-app);
+  color: var(--text);
+}
+
+.modal-panel__body {
+  padding: 20px;
+  font-size: 13.5px;
+  color: var(--text);
+  line-height: 1.6;
+}

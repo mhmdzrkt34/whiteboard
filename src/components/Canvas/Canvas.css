@@ -1,0 +1,22 @@
+.canvas {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  margin-top: 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  background: #ffffff;
+  cursor: default;
+}
+
+.canvas--pan {
+  cursor: grab;
+}
+
+.canvas__bg,
+.canvas__grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
